@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="PolyWatch is an autonomous AI investigator that detects insider trading, coordinated wallets, and pre-news flow on Polymarket — with cited evidence in every report." />
+<meta property="og:title" content="PolyWatch — Forensic intelligence for prediction markets" />
+<meta property="og:description" content="Autonomous AI investigations of insider trading and coordinated flow on Polymarket, with cited evidence." />
+<meta property="og:type" content="website" />
+<title>PolyWatch — Forensic intelligence for prediction markets</title>
+<link rel="stylesheet" href="styles.css" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='6' fill='%23f28c28'/%3E%3C/svg%3E" />
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="./" class="brand">
+      <span class="brand-dot"></span>
+      <span>polywatch</span>
+    </a>
+    <div class="nav-links">
+      <a href="#how">How it works</a>
+      <a href="#demo">Demo</a>
+      <a href="cases.html">Cases</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="container hero-content">
+    <span class="eyebrow">Forensic AI for prediction markets</span>
+    <h1>Catch the trades<br/>nobody was<br/><span class="accent">supposed to make.</span></h1>
+    <p class="lede">PolyWatch is an autonomous investigator for Polymarket. It detects insider flow, coordinated wallets, and pre-news trading across 26 specialised tools — and writes a cited report every time.</p>
+    <div class="cta-row">
+      <a href="#demo" class="btn btn-primary btn-arrow">Watch the demo</a>
+      <a href="cases.html" class="btn btn-ghost">Read the cases</a>
+    </div>
+
+    <div class="stat-strip">
+      <div>
+        <div class="stat-num">26</div>
+        <div class="stat-label">Investigation tools</div>
+      </div>
+      <div>
+        <div class="stat-num">5</div>
+        <div class="stat-label">Evidence categories</div>
+      </div>
+      <div>
+        <div class="stat-num">∞</div>
+        <div class="stat-label">Wallets traceable</div>
+      </div>
+      <div>
+        <div class="stat-num">0</div>
+        <div class="stat-label">Uncited claims</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="problem">
+  <div class="container">
+    <div class="section-tag">The problem</div>
+    <h2>Prediction markets bleed alpha to insiders. Most never get caught.</h2>
+    <p class="section-lede">A wallet buys $200K of YES at 4¢ on a thin market. Six hours later, the news drops. Was it luck, a hunch, or a leak? On Polymarket, the data exists to tell — but nobody is looking.</p>
+
+    <div class="card-grid">
+      <div class="card">
+        <div class="card-icon">// 01</div>
+        <h3>Pre-news positioning</h3>
+        <p>Wallets that consistently buy hours before a market-moving headline. The pattern is in the trade timestamps — most platforms never compare them to news feeds.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">// 02</div>
+        <h3>Coordinated flow</h3>
+        <p>Multiple wallets entering a thin market within minutes of each other, in the same direction. Network analysis surfaces clusters that look like one trader behind many addresses.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">// 03</div>
+        <h3>Brand-new whales</h3>
+        <p>A wallet's first ever Polymarket trade is a six-figure position with perfect timing. The data shows it — if you know to look.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="container">
+    <div class="section-tag">How it works</div>
+    <h2>An autonomous investigator. A cited report. In minutes.</h2>
+    <p class="section-lede">PolyWatch runs a Tree-of-Thought reasoning loop powered by a large language model. It plans, calls tools, evaluates evidence, and backtracks when a hypothesis fails — exactly like a human analyst.</p>
+
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">STEP 01</div>
+        <h3>Pick a market</h3>
+        <p>Search any Polymarket event by keyword or slug. PolyWatch resolves the market and pulls baseline trade and price data.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">STEP 02</div>
+        <h3>Plan and probe</h3>
+        <p>The engine chooses the next tool based on what it has learned so far — across market, statistical, news, wallet, and network categories.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">STEP 03</div>
+        <h3>Evidence with IDs</h3>
+        <p>Every tool result lands in a numbered evidence ledger. Every later claim must cite an evidence ID. No uncited assertions reach the report.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">STEP 04</div>
+        <h3>Cited report</h3>
+        <p>Final output is structured: executive summary, key findings, evidence walkthrough, limitations, recommended next steps. Every fact links back to its source.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="categories">
+  <div class="container">
+    <div class="section-tag">The toolkit</div>
+    <h2>Twenty-six tools. Five categories.</h2>
+    <p class="section-lede">Each investigation moves across at least three categories before it can close. Breadth is enforced by design — a one-dimensional finding is never the final answer.</p>
+
+    <div class="cat-grid">
+      <div class="cat">
+        <div class="cat-name">Market</div>
+        <div class="cat-count">6</div>
+        <div class="cat-desc">Trades, prices, large orders, pre-event movers, market metadata</div>
+      </div>
+      <div class="cat">
+        <div class="cat-name">Statistical</div>
+        <div class="cat-count">6</div>
+        <div class="cat-desc">Abnormal volume, price run-ups, trade timing scores, peer comparisons</div>
+      </div>
+      <div class="cat">
+        <div class="cat-name">News</div>
+        <div class="cat-count">6</div>
+        <div class="cat-desc">News timelines, sentiment around events, pre-news trade correlation</div>
+      </div>
+      <div class="cat">
+        <div class="cat-name">Wallet</div>
+        <div class="cat-count">5</div>
+        <div class="cat-desc">Profiles, trade history, PnL, win rates, first-activity timestamps</div>
+      </div>
+      <div class="cat">
+        <div class="cat-name">Network</div>
+        <div class="cat-count">3</div>
+        <div class="cat-desc">Linked wallets, trader networks, fund-flow tracing</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="demo">
+  <div class="container-narrow">
+    <div class="section-tag">See it run</div>
+    <h2>A full investigation. Three minutes. No edits.</h2>
+    <p class="section-lede">Watch the engine pick a market, choose tools, build the evidence tree, and write the final report — live.</p>
+
+    <div class="video-wrap">
+      <!-- Replace the placeholder below with a YouTube/Loom embed when the demo video is recorded.
+           Example: <iframe src="https://www.youtube.com/embed/VIDEO_ID" allowfullscreen></iframe> -->
+      <div class="video-placeholder">
+        <div class="video-placeholder-icon">▶</div>
+        <p>Demo video uploads here.</p>
+        <small>// PLACEHOLDER — drop a YouTube or Loom embed</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="cases">
+  <div class="container">
+    <div class="section-tag">Selected cases</div>
+    <h2>Investigations of public Polymarket markets — published in full.</h2>
+    <p class="section-lede">Each case is a complete forensic walkthrough with cited evidence. Read one to understand exactly what an investigation produces.</p>
+
+    <div class="case-preview-grid">
+      <a class="case-card" href="cases.html">
+        <span class="placeholder-tag">Draft</span>
+        <div class="case-meta">
+          <span class="case-meta-tag">Politics</span>
+          <span>Aug 2024</span>
+        </div>
+        <h3>The 2024 election whales</h3>
+        <p>Four addresses placed nine-figure directional bets on Polymarket's presidential market in the final week. We trace the funding, timing, and on-chain links.</p>
+        <span class="case-card-cta">Read case →</span>
+      </a>
+
+      <a class="case-card" href="cases.html">
+        <span class="placeholder-tag">Draft</span>
+        <div class="case-meta">
+          <span class="case-meta-tag">Geopolitics</span>
+          <span>Mar 2024</span>
+        </div>
+        <h3>Maduro custody release</h3>
+        <p>The market spiked twelve hours before the headline. We map the wallets that were already long, their funding sources, and their trading history elsewhere.</p>
+        <span class="case-card-cta">Read case →</span>
+      </a>
+
+      <a class="case-card" href="cases.html">
+        <span class="placeholder-tag">Coming</span>
+        <div class="case-meta">
+          <span class="case-meta-tag">Macro</span>
+          <span>Coming soon</span>
+        </div>
+        <h3>The Iran ceasefire flip</h3>
+        <p>YES and NO traded places in under twenty minutes on a thin market. The trade prints tell a specific story about who knew what.</p>
+        <span class="case-card-cta">Read case →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container-narrow">
+    <div class="cta-box">
+      <div class="section-tag center">Get in touch</div>
+      <h2 class="center">For traders, journalists, compliance teams, and anyone who needs to know what happened.</h2>
+      <p class="lede center">PolyWatch is in private beta. We are running pilot investigations with a small group of partners. Tell us what you would investigate and we will get back within 48 hours.</p>
+      <div class="cta-row" style="justify-content: center;">
+        <a href="mailto:adam.christleyy@gmail.com?subject=PolyWatch%20pilot%20enquiry" class="btn btn-primary btn-arrow">Request a pilot</a>
+        <a href="cases.html" class="btn btn-ghost">Read the cases first</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-disclaimer">
+        <strong style="color: var(--text-muted);">PolyWatch</strong> &middot; built 2026.<br/>
+        Investigative reports are produced by an automated reasoning engine. Findings describe trading patterns observed in public on-chain data; they are not legal conclusions about any individual or entity. All wallet identifiers are pseudonymous.
+      </div>
+      <div class="footer-links">
+        <a href="cases.html">Cases</a>
+        <a href="#how">How it works</a>
+        <a href="mailto:adam.christleyy@gmail.com">Contact</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
